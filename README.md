@@ -1,0 +1,1 @@
+yaml-merge-neat probes proxy latency with a short timeout and prints plain output.
