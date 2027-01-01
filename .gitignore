@@ -1,0 +1,9 @@
+bin/
+*.test
+.ruff_cache/
+.idea/
+.env.*.local
+.direnv/
+*.tmp
+*.orig
+.env
